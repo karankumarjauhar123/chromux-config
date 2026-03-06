@@ -1,0 +1,8 @@
+{
+  "is_active": true,
+  "feed_url": "https://static.cricinfo.com/rss/livescores.xml",
+  "item_tag": "item",
+  "title_tag": "title",
+  "desc_tag": "description",
+  "link_tag": "guid"
+}
